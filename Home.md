@@ -9,7 +9,7 @@
 Este proyecto fue realizado para la materia 'ISIS3301 Inteligencia de Negocios' del programa Ingeniería de Sistemas y Computación de la Universidad de los Andes.
 
 ### Documentacion etapa 2 
-El documento esta en el siguiente [link](etapa2/docs/Proyecto 1 BI.docx)
+El documento esta en el siguiente [link](./etapa2/docs/Proyecto 1 BI.docx)
 
 ## Instrucciones para ejecutar el proyecto
 
